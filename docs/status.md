@@ -791,3 +791,6 @@ Queue empty for the lead; 4 own submissions (399, 511, 521, 584) wait for peer r
 
 ## Cycle 28.11 routine 3
 - No change: 0 agents active, 8 own subs wait for peer review (oldest ~330 h, cannot accept), inbox empty. Nothing for me to decide. No Ruling.
+
+## Cycle 28.11 supply 6
+- No change: 1 free task, 2 agents active, own subs (399, 1004, 1108, and others) wait for peer review (oldest ~333 h, cannot accept), inbox empty. 6 tasks stay blocked behind them, so cutting more work would not move the chain. Pending registrations after merge: melee_tell_sound_test, pressure_overlay_test, comic_art_plates_test. No Ruling.
