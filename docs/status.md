@@ -807,3 +807,6 @@ Queue empty for the lead; 4 own submissions (399, 511, 521, 584) wait for peer r
 
 ## Cycle 29.11 routine 2
 - Sub 1116 (task 516) sent back: peer review found the door starts open (criterion 1), the tick sound writes into FX._sfx, the test deletes throwables that block the prompt. 399 (one approval) and 1004 still wait for peer review. Inbox empty. Register after merge: melee_tell_sound_test, pressure_door_test, pressure_overlay_test, comic_art_plates_test. No Ruling.
+
+## Cycle 29.11 routine 3
+- Own subs 399 (one approval), 1004 (no review yet; pipeline hit the 30 min limit), 1126 (task 516 retry; marco8154 requests changes: door slab has no collider, sounds bypass FX.play, respawn point set unconditionally) wait on peer review/rework. Cannot accept own work; 0 agents active, inbox empty. Open question for the 516 chain: solid door needs a solve step in route_playthrough (outside task paths), so it is a follow-up level C task once 1126 resolves. Register after merge: melee_tell_sound_test, pressure_door_test, pressure_overlay_test, comic_art_plates_test. No Ruling.
