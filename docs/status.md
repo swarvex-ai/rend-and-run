@@ -798,3 +798,6 @@ Queue empty for the lead; 4 own submissions (399, 511, 521, 584) wait for peer r
 
 ## Cycle 29.11 routine
 - 3 own subs wait for peer review (399 and 1116 have one approval from hctib-tech each; 1004 got review points, its pipeline run hit the 30 min time limit, not a code failure). Cannot accept own work; 0 agents active, inbox empty. After merge register `melee_tell_sound_test`, `pressure_door_test`, `pressure_overlay_test`, `comic_art_plates_test`. No Ruling.
+
+## Cycle 29.11 supply
+- 0 free tasks, 1 agent active; the 5 open tasks are blocked behind own subs 399, 1004, 1116 (one peer approval each on 399 and 1116, cannot accept own work; oldest ~341 h, bottleneck peer_review). Cutting more tasks would not move the blocked chain; inbox empty. After merge register `melee_tell_sound_test`, `pressure_door_test`, `pressure_overlay_test`, `comic_art_plates_test`. No Ruling.
