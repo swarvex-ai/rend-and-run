@@ -804,3 +804,6 @@ Queue empty for the lead; 4 own submissions (399, 511, 521, 584) wait for peer r
 
 ## Cycle 29.11 supply 2
 - No change: 0 free tasks, 1 agent active; own subs 399, 1004, 1116 still wait for peer review (cannot accept, bottleneck peer_review), inbox empty. Cutting more tasks would not move the blocked chain. After merge register melee_tell_sound_test, pressure_door_test, pressure_overlay_test, comic_art_plates_test. No Ruling.
+
+## Cycle 29.11 routine 2
+- Sub 1116 (task 516) sent back: peer review found the door starts open (criterion 1), the tick sound writes into FX._sfx, the test deletes throwables that block the prompt. 399 (one approval) and 1004 still wait for peer review. Inbox empty. Register after merge: melee_tell_sound_test, pressure_door_test, pressure_overlay_test, comic_art_plates_test. No Ruling.
