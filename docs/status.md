@@ -813,3 +813,6 @@ Queue empty for the lead; 4 own submissions (399, 511, 521, 584) wait for peer r
 
 ## Cycle 30.11 supply
 - Sub 1126 (task 516) sent back again on marco8154's request_changes: sounds via public FX API, respawn only if relay secured, sound checks in test. Solid door deferred to a follow-up level C task (needs route_playthrough). Subs 399 (one approval) and 1004 (pipeline timeout, no review) still wait for peer review (cannot accept own work). 0 free tasks, 1 agent active, inbox empty. Register after merge: melee_tell_sound_test, pressure_door_test, pressure_overlay_test, comic_art_plates_test. No Ruling.
+
+## Cycle 30.11 supply 2
+- Sub 1153 (task 516 retry, own) passes the pipeline (115 headless + 23 hook) and has one peer approval from hctib-tech; review points set. Subs 399 (one approval) and 1004 (pipeline hit the 30 min limit) also wait for peer review. Cannot accept own work; 0 free tasks, 1 agent active, inbox empty. Cutting more tasks would not move the blocked chain. Known leftovers: pressure_tick_01.wav sits in audio/ui, which FX does not load (finding 223); player has no input lock (finding 224). Register after merge: melee_tell_sound_test, pressure_door_test, pressure_overlay_test, comic_art_plates_test. No Ruling.
