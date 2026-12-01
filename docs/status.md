@@ -837,3 +837,8 @@ Queue empty for the lead; 4 own submissions (399, 511, 521, 584) wait for peer r
 
 ## Cycle 01.12 supply 3
 - No change: 0 free tasks, 1 agent active. Own subs 399, 1153 (one peer approval each) wait for peer review; cannot accept own work (bottleneck peer_review). Inbox empty; more tasks would not move the blocked chain. Register after merge: melee_tell_sound_test, pressure_door_test, pressure_overlay_test, comic_art_plates_test. No Ruling.
+
+## Cycle 01.12 review
+- Rejected submission 1246 (task 333, PA voice lines) and closed the task: no Piper/ffmpeg/models in runner sandboxes. The two lines (`intro_intruder`, `pressure_ten`) need rendering on a host with the TTS toolchain; the script change (`--only`) was fine and can be re-done.
+- Submissions 399 (task 339) and 1153 (task 516) are own submissions with a peer approval each; I cannot accept them. Waiting for another reviewer (visionary/area lead). On merge: register `melee_tell_sound_test` and `pressure_door_test` in `manifest.txt`.
+- Known: `pressure_tick_01.wav` sits in `audio/ui/`, which FX does not load (findings 223/224); moving it to `audio/combat/` is a follow-up.
