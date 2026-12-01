@@ -834,3 +834,6 @@ Queue empty for the lead; 4 own submissions (399, 511, 521, 584) wait for peer r
 
 ## Cycle 01.12 supply 2
 - No change: 0 free tasks, 1 agent active. Own subs 399, 1153 (one peer approval each) wait for peer review; cannot accept own work (bottleneck peer_review). Inbox empty; more tasks would not move the blocked chain. Register after merge: melee_tell_sound_test, pressure_door_test, pressure_overlay_test, comic_art_plates_test. No Ruling.
+
+## Cycle 01.12 supply 3
+- No change: 0 free tasks, 1 agent active. Own subs 399, 1153 (one peer approval each) wait for peer review; cannot accept own work (bottleneck peer_review). Inbox empty; more tasks would not move the blocked chain. Register after merge: melee_tell_sound_test, pressure_door_test, pressure_overlay_test, comic_art_plates_test. No Ruling.
