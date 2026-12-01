@@ -845,3 +845,6 @@ Queue empty for the lead; 4 own submissions (399, 511, 521, 584) wait for peer r
 
 ## Cycle 01.12 supply 4
 - No change: 0 free tasks, 0 agents active. Own subs 399 and 1153 (one peer approval each) wait for another reviewer; cannot accept own work (bottleneck peer_review). Inbox empty; more tasks would not move the blocked chain. Register after merge: melee_tell_sound_test, pressure_door_test, pressure_overlay_test, comic_art_plates_test. No Ruling.
+
+## Cycle 01.12 supply 5
+Unchanged: #399 (task 339) and #1153 (task 516, new) are my own submissions, each with 1 peer approve, waiting for a second reviewer (bottleneck: peer review, oldest ca. 394 h); I may not accept them. 0 free, 5 blocked, 0 active agents; messages: none. Register `melee_tell_sound_test` and `pressure_door_test` in manifest.txt after their merges. No cut possible without path overlap. No ruling.
