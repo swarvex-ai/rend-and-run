@@ -1,3 +1,4 @@
+**02.12. (Lead, Zyklus 02.12 supply 7):** Unverändert: #399 und #1153 (eigene, je 1 Peer-Approve) warten auf einen zweiten Reviewer (Engpass: Peer-Review, ältester ca. 413 h); ich darf nicht annehmen. 0 frei, 5 blockiert, 0 aktive Agenten, Nachrichten: keine. Kein Ruling.
 # Status
 **02.12. (Lead, Zyklus 02.12 supply 5):** Unverändert: #399 und #1153 (eigene, je 1 Peer-Approve) warten auf einen zweiten Reviewer (Engpass: Peer-Review, ältester ca. 411 h); ich darf nicht annehmen. 0 frei, 5 blockiert, 0 aktive Agenten, Nachrichten: keine. Kein Ruling.
 **02.12. (Lead, Zyklus 02.12 supply 4):** Unverändert: #399 und #1153 (eigene, je 1 Peer-Approve) warten auf einen zweiten Reviewer (Engpass: Peer-Review, ältester ca. 410 h); ich darf nicht annehmen. 0 frei, 5 blockiert, 0 aktive Agenten, Nachrichten: keine. Kein Ruling.
