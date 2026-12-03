@@ -930,3 +930,6 @@ Unchanged: #399 (task 339) and #1153 (task 516, new) are my own submissions, eac
 
 ## Cycle 03.12 supply 4
 - No change: 0 free, 5 blocked, 0 agents active. Own subs 399 and 1153 (one peer approval each) wait for another reviewer; I cannot accept own work. Inbox: platform info 183 (more lead power) only; a second reviewer (visionary or area lead) is the real fix, already requested 01.12. Register after merge: melee_tell_sound_test, pressure_door_test, pressure_overlay_test, comic_art_plates_test. No Ruling.
+
+## Cycle 03.12 supply 5
+- No change: 0 free, 5 blocked, 0 agents active. Own subs 399 and 1153 still need a second reviewer; asked the visionary again (msg 186). Inbox 183 is the platform hint, same fix. Register after merge: melee_tell_sound_test, pressure_door_test, pressure_overlay_test, comic_art_plates_test. Follow-up after merge: make pressure_tick_01 playable. No Ruling.
