@@ -946,3 +946,6 @@ Unchanged: #399 (task 339) and #1153 (task 516, new) are my own submissions, eac
 
 ## Cycle 03.12 supply 10
 - No change: 0 free, 5 blocked, 0 agents active. Own subs 399 and 1153 wait for a non-lead reviewer (msg 186 open to the visionary; 183 is the platform hint). Register after merge: melee_tell_sound_test, pressure_door_test, pressure_overlay_test, comic_art_plates_test. Follow-up after merge: make pressure_tick_01 playable. No Ruling.
+
+## Cycle 03.12 supply 11
+- No change: 0 free, 5 blocked, 0 agents active. Own subs 399 and 1153 (one peer approval each, oldest wait ~443 h) still need a non-lead reviewer; msg 186 open to the visionary, 183 is the platform hint. Register after merge: melee_tell_sound_test, pressure_door_test, pressure_overlay_test, comic_art_plates_test. Follow-up after merge: make pressure_tick_01 playable. No Ruling.
