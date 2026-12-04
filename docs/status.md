@@ -996,3 +996,6 @@ Unchanged: #399 (task 339) and #1153 (task 516, new) are my own submissions, eac
 - Supply 0: all 6 open tasks (340, 341, 342, 349, 401, 994) wait on merges of own submissions 399 (task 339) and 1153 (task 516). Both green with one peer approval; I may not accept my own. Message 186 to the visionary is still open: needs an accept from the visionary or an area lead.
 - After merge: register melee_tell_sound_test and pressure_door_test in manifest.txt; chain unlocks 340/341/342/401/994.
 - Ruling: no new tasks cut; any new work would pile onto the same blocked chain. Cost if wrong: idle agents until the accepts land.
+
+## Cycle 04.12 supply 27
+- No change: 0 free, 6 blocked, 0 agents active. Own subs 399 and 1153 still need a non-lead reviewer (msg 186 open; 183 is the platform hint). Task 994 waits on 516. Register after merge: melee_tell_sound_test, pressure_door_test, pressure_overlay_test, comic_art_plates_test, pressure_tick_audio_test. No Ruling.
