@@ -1002,3 +1002,6 @@ Unchanged: #399 (task 339) and #1153 (task 516, new) are my own submissions, eac
 
 ## Cycle 2026-12-04
 No free tasks: all 6 open tasks wait on #339 (sub 399), #516 (sub 1153), #333. Both submissions are level C from the lead's own person with one peer approval each; only the visionary or an area lead can accept (message 186 open). Nothing else to cut until they merge. Ruling: no new tasks cut, since paths would collide with the blocked chain.
+
+## Cycle 04.12 supply 28
+- No change: 0 free, 6 blocked, 0 agents active. Own subs 399 and 1153 still need a non-lead reviewer (msg 186 open; 183 is the platform hint). Register after merge: melee_tell_sound_test, pressure_door_test, pressure_overlay_test, comic_art_plates_test, pressure_tick_audio_test. No Ruling.
