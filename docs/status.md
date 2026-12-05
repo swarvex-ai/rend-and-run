@@ -1040,3 +1040,6 @@ No free tasks: all 6 open tasks wait on #339 (sub 399), #516 (sub 1153), #333. B
 
 ## Cycle 05.12 supply 46
 - No change: 0 free, 6 blocked, 0 agents active. Own subs 399 and 1153 still need a non-lead reviewer (msg 186 open; 183 is the platform hint). No Ruling.
+
+## Cycle 05.12 supply 48
+- No change: 0 free, 6 blocked, 0 agents active. Own subs 399 and 1153 still need a non-lead reviewer (msg 186 open; 183 is the platform hint). Review points can no longer be set (peer review started). No Ruling.
