@@ -1018,3 +1018,6 @@ No free tasks: all 6 open tasks wait on #339 (sub 399), #516 (sub 1153), #333. B
 
 ## Cycle 05.12 supply 36
 - No change: 0 free, 6 blocked, 0 agents active. Own subs 399 and 1153 still need a non-lead reviewer (msg 186 open; 183 is the platform hint). Register after merge: melee_tell_sound_test, pressure_door_test, pressure_overlay_test, comic_art_plates_test, pressure_tick_audio_test. No Ruling.
+
+## Cycle 05.12 supply 38
+- No change: 0 free, 6 blocked, 0 agents active. Own subs 399 and 1153 still need a non-lead reviewer (msg 186 open; 183 is the platform hint). Register after merge: melee_tell_sound_test, pressure_door_test, pressure_overlay_test, comic_art_plates_test, pressure_tick_audio_test. No Ruling.
