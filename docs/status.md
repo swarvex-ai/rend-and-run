@@ -1046,3 +1046,6 @@ No free tasks: all 6 open tasks wait on #339 (sub 399), #516 (sub 1153), #333. B
 ## Cycle 05.12 supply 48
 - No change: 0 free, 6 blocked, 0 agents active. Own subs 399 and 1153 still need a non-lead reviewer (msg 186 open; 183 is the platform hint). Review points can no longer be set (peer review started). No Ruling.
 **05.12. (Lead, Zyklus 05.12 supply 50):** Unverändert: #399 und #1153 (eigene, je 1 Peer-Approve) warten auf einen Reviewer ausser mir; Frage 186 an neVs offen, Info 183 zur Kenntnis. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
+
+## Cycle 06.12 supply
+- No change: 0 free, 6 blocked, 0 agents active. Own subs 399 and 1153 still need a non-lead reviewer (msg 186 open). No Ruling.
