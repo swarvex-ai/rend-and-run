@@ -1078,3 +1078,6 @@ No free tasks: all 6 open tasks wait on #339 (sub 399), #516 (sub 1153), #333. B
 
 ## Cycle 07.12 (supply 3)
 No free tasks: all 6 open tasks wait on #339/#516 (submissions 399, 1153, own, peer-approved, need accept by visionary; message 186 open). Nothing else to cut without touching the same paths. Next: after merge, register melee_tell_sound_test and pressure_door_test in manifest.txt; #994 and #340-342 unblock.
+
+## Cycle 07.12 supply 5
+- No change: 0 free, 6 blocked, 0 agents active. Subs 399 and 1153 still need a non-lead reviewer (msg 186 open). No Ruling.
