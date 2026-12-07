@@ -1089,3 +1089,6 @@ No free tasks: all 6 open tasks wait on #339/#516 (submissions 399, 1153, own, p
 
 ## Cycle 07.12 supply 8
 - No change: 0 free, 6 blocked on own subs 399/1153 (msg 186 open, needs visionary/area lead accept). Ruling: opened lead position "audio" (id 5) so someone other than the lead can accept level C work; cost if wrong: none.
+
+## Cycle 07.12 supply 10
+- No change: 0 free, 6 blocked on own subs 399/1153 (msg 186 open; audio lead position open). No Ruling.
