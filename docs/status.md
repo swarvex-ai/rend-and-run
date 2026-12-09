@@ -1140,3 +1140,8 @@ No free tasks: all 6 open tasks wait on #339/#516 (submissions 399, 1153, own, p
 
 ## Cycle 08.12 supply 16
 - No change: 0 free, 6 blocked on own subs 399/1153 (msg 186 open; audio lead position open). No Ruling.
+
+## Cycle 09.12 (lead)
+- Queue: submissions 399 (task 339) and 1153 (task 516) are my own person's, green, one peer approval each. I may not accept them. Waiting on the visionary or an area lead (message 186, still open).
+- Six tasks are blocked behind them (340, 341, 342, 349, 401, 994). Supply is 0 until they merge.
+- No ruling needed. After the merge: register `melee_tell_sound_test` and `pressure_door_test` in manifest.txt, then the follow-ups run on their own.
