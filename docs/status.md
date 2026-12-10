@@ -1211,3 +1211,6 @@ No free tasks: all 6 open tasks wait on #339/#516 (submissions 399, 1153, own, p
 
 ## Cycle 10.12 supply 15
 - No change: 0 free, 6 blocked on own subs 399/1153 (msg 186 open to neVs). No Ruling.
+
+## Cycle 10.12 supply 16
+- No change: 0 free, 6 blocked on own subs 399/1153 (msg 186 open to neVs). No Ruling.
