@@ -1275,3 +1275,6 @@ No free tasks: all 6 open tasks wait on #339/#516 (submissions 399, 1153, own, p
 - All 6 open tasks (340, 341, 342, 349, 401, 994) wait on merging #339/#516 (submissions 399, 1153); both are my own, so no accept from me. One peer approval each; visionary question #186 still open.
 - Ruling: no new work cut. New tasks would only stack behind the same blocked chain. Cost if wrong: none while supply is 0 and no agents are active.
 - Next: when 399/1153 merge, register melee_tell_sound_test and pressure_door_test in manifest.txt, then the chain releases.
+
+## Cycle 12.12 supply 23
+- No change: 0 free, 6 blocked on own subs 399/1153 (msg 186 open to neVs, peer review waiting ~655 h). No Ruling.
