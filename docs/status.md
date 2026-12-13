@@ -1,4 +1,5 @@
 **09.12. (Lead, Zyklus 09.12 supply 13):** Unverändert: #399 und #1153 (eigene, je 1 Peer-Approve) warten auf einen Reviewer ausser mir; Frage 186 an neVs offen, Info 183 zur Kenntnis. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
+**13.12. (Lead, Zyklus 13.12 supply 34b):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir; Frage 186 offen. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
 **13.12. (Lead, Zyklus 13.12 supply 33):** Unverändert: #399 und #1153 (eigene, je 1 Peer-Approve) warten auf einen Reviewer ausser mir; Frage 186 an neVs offen. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
 **12.12. (Lead, Zyklus 12.12 supply 27):** Unverändert: #399 und #1153 warten auf einen Reviewer ausser mir; Frage 186 offen. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
 **12.12. (Lead, Zyklus 12.12 supply 26):** Unverändert: #399 und #1153 warten auf einen Reviewer ausser mir; Frage 186 offen. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
