@@ -1322,3 +1322,6 @@ No free tasks: all 6 open tasks wait on #339/#516 (submissions 399, 1153, own, p
 
 ## Cycle 14.12 supply 40
 - No change: 0 free, 6 blocked on own subs 399/1153 (msg 186 open, peer review waiting ~700 h). No Ruling.
+
+## Cycle 14.12 supply 41
+- No change: 0 free, 6 blocked on own subs 399/1153 (msg 186 open, peer review waiting ~698 h). No Ruling.
