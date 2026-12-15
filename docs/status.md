@@ -1387,3 +1387,6 @@ No free tasks: all 6 open tasks wait on #339/#516 (submissions 399, 1153, own, p
 ## Cycle 15.12 supply 64
 - No change: 0 free, 6 blocked on own subs 399/1153 (msg 186 open, peer review waiting ~734 h). No Ruling.
 **15.12. (Lead, Zyklus 15.12 supply 65):** Unverändert: #399 und #1153 (eigene, je 1 Peer-Approve) warten auf einen Reviewer ausser mir; Frage 186 an neVs offen. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
+
+## Cycle 15.12 supply 66
+- No change: 0 free, 6 blocked on own subs 399/1153 (msg 186 open, peer review waiting ~735 h). No Ruling.
