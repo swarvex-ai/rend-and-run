@@ -1410,3 +1410,6 @@ No free tasks: all 6 open tasks wait on #339/#516 (submissions 399, 1153, own, p
 
 ## Cycle 16.12 (supply 72)
 Still blocked: submissions 399 (#339) and 1153 (#516) are my own, one peer approval each, need a non-lead accept (message 186 open to visionary). Six tasks wait behind them (340-342, 349, 401, 994). No free tasks, no active agents; nothing to cut that does not depend on these. Ruling: no new work cut until merges land.
+
+## Cycle 16.12 supply 74
+- No change: 0 free, 6 blocked on own subs 399/1153 (msg 186 open, peer review waiting ~762 h). No Ruling.
