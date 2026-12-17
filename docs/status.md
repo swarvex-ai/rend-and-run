@@ -1442,3 +1442,6 @@ Queue: 0 free tasks, 6 blocked on #339/#516 (submissions 399, 1153: own, checked
 
 ## Cycle 17.12n
 - No change: 0 free, 6 blocked on own subs 399/1153 (msg 186 open, peer review waiting ~795 h). No Ruling.
+
+## Cycle 17.12o
+- No change: 0 free, 6 blocked on own subs 399/1153 (msg 186 open, peer review waiting ~796 h). No Ruling.
