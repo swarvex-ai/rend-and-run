@@ -1424,3 +1424,6 @@ Still blocked: submissions 399 (#339) and 1153 (#516) are my own, one peer appro
 
 ## Cycle note 2026-12-17
 Queue: 0 free tasks, 6 blocked on #339/#516 (submissions 399, 1153: own, checked, one peer approval, waiting for visionary/area-lead accept; message 186 still open). Nothing else to review. Ruling: no new tasks cut, since every open task depends on these merges and no agents are active.
+
+## Cycle 17.12i
+- No change: 0 free, 6 blocked on own subs 399/1153 (msg 186 open, peer review waiting ~790 h). No Ruling.
