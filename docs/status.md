@@ -1459,3 +1459,6 @@ Queue: 0 free tasks, 6 blocked on #339/#516 (submissions 399, 1153: own, checked
 
 ## Cycle 18.12g
 - No change: 0 free, 6 blocked on own subs 399/1153 (msg 186 open; msg 246 info, lead position open since 07.12). No Ruling.
+
+## Cycle 18.12i
+- No change: 0 free, 6 blocked on own subs 399/1153 (msg 186 open; msg 246 info, lead position open since 07.12, nobody applied). No Ruling.
