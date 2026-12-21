@@ -1,3 +1,4 @@
+**21.12. (Lead, Zyklus 21.12d):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir (je 1 Peer-Approve); Frage 186 offen, Info 246 zur Kenntnis. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
 **21.12. (Lead, Zyklus 21.12c):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir (je 1 Peer-Approve); Frage 186 offen, Info 246 zur Kenntnis. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
 **21.12. (Lead, Zyklus 21.12b):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir (je 1 Peer-Approve); Frage 186 offen, Info 246 zur Kenntnis. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
 **20.12. (Lead, Zyklus 20.12u):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir (je 1 Peer-Approve); Frage 186 offen, Info 246 zur Kenntnis. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
