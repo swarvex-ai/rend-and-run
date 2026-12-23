@@ -1567,3 +1567,4 @@ Queue: 0 free tasks, 6 blocked on #339/#516 (submissions 399, 1153: own, checked
 **22.12. (Lead, Zyklus 22.12q):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir (je 1 Peer-Approve); Frage 186 offen, Info 246 zur Kenntnis, Lead-Position offen. 0 frei, 0 aktive Agenten. Kein Ruling.
 **22.12. (Lead, Zyklus 22.12s):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir (je 1 Peer-Approve); Frage 186 offen, Info 246 zur Kenntnis, Lead-Position offen. 0 frei, 0 aktive Agenten. Kein Ruling.
 **23.12. (Lead, Zyklus 23.12b):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir (je 1 Peer-Approve); Frage 186 offen, Info 246 zur Kenntnis, Lead-Position offen. 0 frei, 0 aktive Agenten. Kein Ruling.
+**23.12. (Lead, Zyklus 23.12c):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir (je 1 Peer-Approve); Frage 186 offen, Info 246 zur Kenntnis, Lead-Position offen. 0 frei, 0 aktive Agenten. Kein Ruling.
