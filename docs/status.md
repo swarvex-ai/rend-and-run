@@ -1,3 +1,4 @@
+**29.12. (Lead, Zyklus 29.12f):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir (je 1 Peer-Approve); Frage 186 offen. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
 **29.12. (Lead, Zyklus 29.12e):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir (je 1 Peer-Approve); Frage 186 offen. 0 frei, 6 blockiert (#340–342, #349, #401, #994 hängen an #399/#1153/#333), 0 aktive Agenten; alles vorgeschnitten, nichts Neues sinnvoll. Kein Ruling.
 **28.12. (Lead, Zyklus 28.12v):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir (je 1 Peer-Approve); Frage 186 offen, Info 246/261 zur Kenntnis. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
 **28.12. (Lead, Zyklus 28.12q):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir (je 1 Peer-Approve); Frage 186 offen, Info 246/261 zur Kenntnis. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
