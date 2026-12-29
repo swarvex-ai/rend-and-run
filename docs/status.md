@@ -1689,3 +1689,4 @@ Queue: 0 free tasks, 6 blocked on #339/#516 (submissions 399, 1153: own, checked
 **29.12. (Lead, Zyklus 29.12c):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir (je 1 Peer-Approve); Frage 186 offen, Infos 246/261 zur Kenntnis. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
 **29.12. (Lead, Zyklus 29.12d):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir (je 1 Peer-Approve); Frage 186 offen, Infos 246/261 beantwortet. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
 **29.12. (Lead, Zyklus 29.12g):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir (je 1 Peer-Approve); Frage 186 offen. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
+**29.12. (Lead, Zyklus 29.12h):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir (je 1 Peer-Approve); Frage 186 offen. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
