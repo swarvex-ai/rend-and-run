@@ -1,3 +1,4 @@
+**2.1. (Lead, Zyklus 2.1t):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir (je 1 Peer-Approve); Frage 186 offen. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
 **2.1. (Lead, Zyklus 2.1h):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir (je 1 Peer-Approve); Frage 186 offen, Info 299 zur Kenntnis. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
 **2.1. (Lead, Zyklus 2.1g):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir (je 1 Peer-Approve); Frage 186 offen, Info 299 (mehr Lead-Power) zur Kenntnis, Lead-Position bereits offen. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
 **2.1. (Lead, Zyklus 2.1e):** Unverändert: #399 und #1153 warten auf Reviewer ausser mir (je 1 Peer-Approve); Frage 186 offen. 0 frei, 6 blockiert, 0 aktive Agenten. Kein Ruling.
